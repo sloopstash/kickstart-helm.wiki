@@ -19,44 +19,44 @@
 - [How to install Kubernetes client on Windows, Mac, and Linux?](https://sloopstash.com/knowledge-base/how-to-install-kubernetes-client-on-windows-mac-and-linux.html)
 
 
-## Setup Kubernetes starter-kit
+## Setup Helm starter-kit
 ### Windows
-Below are the steps you can use to setup our Kubernetes starter-kit while using the Windows operating system.
+Below are the steps you can use to setup our Helm starter-kit while using the Windows operating system.
 
 1. Open the **Git Bash** terminal in **administrator** mode.
-2. Execute the below commands in the Git Bash terminal to setup our Kubernetes starter-kit.
+2. Execute the below commands in the Git Bash terminal to setup our Helm starter-kit.
 
 ```powershell
-# Download Kubernetes starter-kit from GitHub to local filesystem path.
-$ git clone https://github.com/sloopstash/kickstart-kubernetes.git /opt/kickstart-kubernetes
+# Download Helm starter-kit from GitHub to local filesystem path.
+$ git clone https://github.com/sloopstash/kickstart-helm.git /opt/kickstart-helm
 ```
 
 ### Mac
-Here are the instructions for setting up our Kubernetes starter-kit on a Mac operating system.
+Here are the instructions for setting up our Helm starter-kit on a Mac operating system.
 
 1. Open the terminal.
-2. Execute the below commands in the terminal to setup our Kubernetes starter-kit.
+2. Execute the below commands in the terminal to setup our Helm starter-kit.
 
 ```bash
-# Download Kubernetes starter-kit from GitHub to local filesystem path.
-$ sudo git clone https://github.com/sloopstash/kickstart-kubernetes.git /opt/kickstart-kubernetes
+# Download Helm starter-kit from GitHub to local filesystem path.
+$ sudo git clone https://github.com/sloopstash/kickstart-helm.git /opt/kickstart-helm
 
-# Change ownership of Kubernetes starter-kit directory.
-$ sudo chown -R $USER /opt/kickstart-kubernetes
+# Change ownership of Helm starter-kit directory.
+$ sudo chown -R $USER /opt/kickstart-helm
 ```
 
 ### Linux
-You can use the following commands to setup our Kubernetes starter-kit in any Linux-based operating system.
+You can use the following commands to setup our Helm starter-kit in any Linux-based operating system.
 
 1. Open the terminal.
-2. Execute the below commands in the terminal to setup our Kubernetes starter-kit.
+2. Execute the below commands in the terminal to setup our Helm starter-kit.
 
 ```bash
-# Download Kubernetes starter-kit from GitHub to local filesystem path.
-$ sudo git clone https://github.com/sloopstash/kickstart-kubernetes.git /opt/kickstart-kubernetes
+# Download Helm starter-kit from GitHub to local filesystem path.
+$ sudo git clone https://github.com/sloopstash/kickstart-helm.git /opt/kickstart-helm
 
-# Change ownership of Kubernetes starter-kit directory.
-$ sudo chown -R $USER:$USER /opt/kickstart-kubernetes
+# Change ownership of Helm starter-kit directory.
+$ sudo chown -R $USER:$USER /opt/kickstart-helm
 ```
 
 
