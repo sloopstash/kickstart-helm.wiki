@@ -58,6 +58,9 @@ $ sudo git clone https://github.com/sloopstash/kickstart-kubernetes.git /opt/kic
 $ sudo chown -R $USER:$USER /opt/kickstart-kubernetes
 ```
 
+## Automate and deploy Linux VMs of Kubernetes nodes
+- [Automate and deploy Linux VMs of Kubernetes nodes](https://github.com/sloopstash/kickstart-kubernetes/wiki/Automate-and-deploy-Linux-VMs-of-Kubernetes-nodes)
+
 ## Setup Helm starter-kit
 ### Windows
 Below are the steps you can use to setup our Helm starter-kit while using the Windows operating system.
