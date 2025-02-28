@@ -1,4 +1,4 @@
-Learn how to install the Helm on the Linux operating system.
+Learn how to install the Helm on Linux-based operating systems.
 
 ## What is Helm?
 Helm is a package manager specifically designed for Kubernetes that simplifies the deployment and management of applications within Kubernetes clusters. It allows users to define, install, and upgrade complex applications using pre-configured templates known as "charts." Helm charts bundle all the necessary Kubernetes resources, such as deployments, services, and config maps, making them easy to share, reuse, and version. By providing a standardized framework for deploying and managing Kubernetes applications, Helm enables more efficient handling of Kubernetes resources.
