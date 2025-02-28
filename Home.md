@@ -60,5 +60,3 @@ $ sudo chown -R $USER:$USER /opt/kickstart-kubernetes
 
 ## Automate and deploy Linux VMs of Kubernetes nodes
 - [Automate and deploy Linux VMs of Kubernetes nodes](https://github.com/sloopstash/kickstart-kubernetes/wiki/Automate-and-deploy-Linux-VMs-of-Kubernetes-nodes)
-
-```
